@@ -24,33 +24,33 @@ Google's 2026 Environmental Report covers its environmental performance during 2
 
 Energy and electricity
 
-Google contracted more than 12 GW of additional clean energy during 2025 through power purchase agreements, energy storage agreements and environmental attribute certificates. [1]
+Google contracted more than 12 GW of additional clean energy during 2025 through power purchase agreements, energy storage agreements and environmental attribute certificates. 
 
-Google's total electricity consumption increased substantially, with approximately 43 TWh of global renewable electricity matching shown for 2025 in its electricity reporting. This illustrates the scale of electricity demand associated with its operations. [2]
+Google's total electricity consumption increased substantially, with approximately 43 TWh of global renewable electricity matching shown for 2025 in its electricity reporting. This illustrates the scale of electricity demand associated with its operations. 
 
-Google's average carbon-free energy (CFE) matching is assessed hourly, rather than relying exclusively on annual renewable-energy purchases. [2]
+Google's average carbon-free energy (CFE) matching is assessed hourly, rather than relying exclusively on annual renewable-energy purchases.
 
 Carbon emissions
 
-Scope 1 emissions (direct emissions from sources such as backup generators, natural gas and refrigerant leakage) were approximately 86,100 tonnes CO₂e in 2025. [2]
+Scope 1 emissions (direct emissions from sources such as backup generators, natural gas and refrigerant leakage) were approximately 86,100 tonnes CO₂e in 2025.
 
-Scope 2 market-based emissions (purchased electricity and other indirect energy) were approximately 2.815 million tonnes CO₂e. [2]
+Scope 2 market-based emissions (purchased electricity and other indirect energy) were approximately 2.815 million tonnes CO₂e. 
 
-Scope 2 location-based emissions were approximately 15.149 million tonnes CO₂e. [2]
+Scope 2 location-based emissions were approximately 15.149 million tonnes CO₂e. 
 
-Google's ambition-based Scope 3 emissions were approximately 11.6 million tonnes CO₂e, mainly associated with its supply chain and equipment. [2]
+Google's ambition-based Scope 3 emissions were approximately 11.6 million tonnes CO₂e, mainly associated with its supply chain and equipment. 
 
 The difference between Scope 2 figures demonstrates how renewable electricity contracts affect reported emissions. Scope 3 is particularly important because manufacturing hardware and purchasing equipment also contribute to Google's environmental footprint.
 
 Water consumption
 
-Google data centres consumed approximately 10,523 million US gallons of water in 2025. [2]
+Google data centres consumed approximately 10,523 million US gallons of water in 2025.
 
-Total water consumption across data centres, offices and other facilities reached 10,869 million gallons. [2]
+Total water consumption across data centres, offices and other facilities reached 10,869 million gallons. 
 
-Google replenished approximately 7.7 billion gallons, equivalent to around 78% of its total freshwater consumption in 2025. [1]
+Google replenished approximately 7.7 billion gallons, equivalent to around 78% of its total freshwater consumption in 2025.
 
-Its water stewardship programme included 165 projects across 97 watersheds. [1]
+Its water stewardship programme included 165 projects across 97 watersheds.
 
 Google recognises that water availability varies between locations and uses local water-risk assessments to inform data-centre design and cooling decisions. However, replenishment should not be interpreted as eliminating the environmental impact of water consumption in individual communities. 
 ### 2.2 LB vs MB in practice (2–4 sentences)
@@ -60,7 +60,7 @@ Google Cloud's Carbon Footprint tool provides both LB and MB emissions, broken d
 ### 2.3 Risks & trade‑offs (grid & water) (≈1 paragraph)
 Google faces a challenge when choosing locations for new data centres because the cheapest or most convenient locations are not necessarily the cleanest or most environmentally appropriate. Locating facilities close to users reduces latency and network transmission requirements, but the local electricity grid may have a high carbon intensity. Conversely, a region with abundant renewable electricity may be further from users, creating additional network requirements. Therefore, operators must balance latency, grid emissions, electricity availability and infrastructure costs.
 
-Water consumption creates another significant challenge. Evaporative cooling can reduce electricity requirements because water removes heat efficiently, but it consumes freshwater through evaporation. Air-cooled systems generally reduce direct water consumption but can require more electricity, particularly in hot climates. Liquid cooling can also support high-density computing, although its overall water impact depends on the cooling system design. The International Energy Agency reports that approximately 30% of existing and planned global data-centre capacity is located in areas experiencing high water stress. [4]
+Water consumption creates another significant challenge. Evaporative cooling can reduce electricity requirements because water removes heat efficiently, but it consumes freshwater through evaporation. Air-cooled systems generally reduce direct water consumption but can require more electricity, particularly in hot climates. Liquid cooling can also support high-density computing, although its overall water impact depends on the cooling system design. The International Energy Agency reports that approximately 30% of existing and planned global data-centre capacity is located in areas experiencing high water stress.
 
 Another concern is seasonal water demand. Hot weather increases cooling requirements, potentially creating peak-day water consumption precisely when local communities are experiencing water shortages. Google should therefore assess both annual water consumption and maximum daily demand when selecting and operating sites.
 
@@ -71,55 +71,101 @@ Netflix publishes an annual Environmental, Social and Governance (ESG) Report. I
 
 The main findings include:
 
-Purchased electricity: Netflix purchased 168,425 MWh of grid electricity in 2025, compared with 158,039 MWh in 2024. [5]
+Purchased electricity: Netflix purchased 168,425 MWh of grid electricity in 2025, compared with 158,039 MWh in 2024. 
 
-Renewable electricity: Netflix reported matching 100% of its global electricity consumption with renewable electricity in 2025. [5]
+Renewable electricity: Netflix reported matching 100% of its global electricity consumption with renewable electricity in 2025. 
 
-Scope 1: Direct emissions were 38,379 tonnes CO₂e in 2025. [5]
+Scope 1: Direct emissions were 38,379 tonnes CO₂e in 2025. 
 
-Scope 2: Market-based emissions were 160 tonnes CO₂e, compared with location-based emissions of 41,284 tonnes CO₂e. [5]
+Scope 2: Market-based emissions were 160 tonnes CO₂e, compared with location-based emissions of 41,284 tonnes CO₂e. 
 
-Scope 3: Market-based emissions reached approximately 1,053,697 tonnes CO₂e in 2025. Location-based Scope 3 emissions were approximately 1,294,244 tonnes CO₂e. [5]
+Scope 3: Market-based emissions reached approximately 1,053,697 tonnes CO₂e in 2025. Location-based Scope 3 emissions were approximately 1,294,244 tonnes CO₂e. 
 
-Netflix has a science-based Scope 3 target to reduce emissions intensity by 55% per US dollar of value added by 2030, against its target baseline. Its 2025 report indicates that Scope 3 emissions still account for over 90% of its overall greenhouse gas footprint. The largest sources include purchased goods and services, business travel and capital goods. [5]
+Netflix has a science-based Scope 3 target to reduce emissions intensity by 55% per US dollar of value added by 2030, against its target baseline. Its 2025 report indicates that Scope 3 emissions still account for over 90% of its overall greenhouse gas footprint. The largest sources include purchased goods and services, business travel and capital goods. 
 
 Netflix also works with Amazon Web Services (AWS) for cloud computing and storage. It reports that the electricity supporting its cloud computing requirements was 99% carbon-free in 2025, reflecting AWS's clean-energy procurement and efficiency initiatives. 
 
 ### 3.2 Operational realities & carbon‑aware opportunities (≈1 paragraph)
-Netflix's main digital workload is video streaming, supported by cloud computing, content storage, video encoding and content delivery networks (CDNs). Streaming requires substantial infrastructure to distribute video efficiently to millions of users. Netflix addresses this through its Open Connect programme, which places content delivery appliances within internet service provider (ISP) networks. This reduces the distance video data must travel and helps avoid unnecessary network transmission. Netflix works with more than 1,000 ISP partners worldwide. [6]
+Netflix's main digital workload is video streaming, supported by cloud computing, content storage, video encoding and content delivery networks (CDNs). Streaming requires substantial infrastructure to distribute video efficiently to millions of users. Netflix addresses this through its Open Connect programme, which places content delivery appliances within internet service provider (ISP) networks. This reduces the distance video data must travel and helps avoid unnecessary network transmission. Netflix works with more than 1,000 ISP partners worldwide. 
 
 A realistic improvement would be to introduce more carbon-aware scheduling for non-urgent workloads, such as video encoding, content analysis and background data processing. These activities could be moved towards regions and times when electricity has a lower location-based carbon intensity. Real-time streaming should remain prioritised to protect viewing quality and avoid buffering. This would reduce emissions without requiring customers to change their viewing habits. Netflix could also continue improving video compression so that equivalent picture quality requires less data transmission. Its existing Open Connect programme already demonstrates the potential of infrastructure efficiency.
 ### 3.3 Water awareness (3–5 sentences)
-Netflix does not publish a separate global water consumption or WUE figure for its streaming infrastructure in its 2025 ESG report. This makes it difficult to establish the exact water footprint of its digital platform. However, Netflix relies on AWS for cloud computing and storage, meaning that water consumption associated with third-party data centres is relevant to its environmental impact. [5]
+Netflix does not publish a separate global water consumption or WUE figure for its streaming infrastructure in its 2025 ESG report. This makes it difficult to establish the exact water footprint of its digital platform. However, Netflix relies on AWS for cloud computing and storage, meaning that water consumption associated with third-party data centres is relevant to its environmental impact.
 
-Data-centre cooling can require substantial water, particularly where evaporative cooling is used. The location of cloud infrastructure is therefore important because facilities in water-stressed regions may place additional pressure on local supplies. The IEA identifies both direct cooling and electricity generation as important contributors to data-centre-related water consumption. [4]
+Data-centre cooling can require substantial water, particularly where evaporative cooling is used. The location of cloud infrastructure is therefore important because facilities in water-stressed regions may place additional pressure on local supplies. The IEA identifies both direct cooling and electricity generation as important contributors to data-centre-related water consumption. 
 
 Netflix should report the estimated water footprint of its cloud and CDN infrastructure, including withdrawal, consumption, WUE and peak-day water demand. It should also disclose the proportion of its computing workloads hosted in water-stressed regions. These disclosures would make its environmental reporting more comprehensive.
 
 ## 4) Two concrete recommendations (≈150–200 words total)
-- **For the operator**: *Write 2–4 sentences. Make it specific, feasible this year (e.g., expand region‑level LB transparency; heat‑reuse; publish WUE and peak‑day capacity; carbon‑aware job slots).*  
-- **For the platform**: *Write 2–4 sentences. Example themes: default carbon‑aware scheduling for non‑urgent tasks; nudge background jobs to low‑carbon regions; lightweight formats/bitrates at no QoE loss; publish more granular impact data.*
-
+- **For the operator**: *Google should expand hourly, region-specific carbon reporting and use it to guide data-centre workload allocation. Non-urgent computing tasks should be scheduled when local electricity grids have lower carbon intensity, while latency-sensitive services remain close to users. Google should also publish more detailed site-level WUE and peak-day water consumption figures. This would allow local communities and infrastructure planners to assess water risks more accurately and encourage investment in alternative cooling technologies where freshwater is scarce. 
+- **For the platform**: Netflix should introduce a carbon-aware scheduling system for background computing, including video encoding, analytics and non-urgent cloud processing. These workloads could run in regions and time periods with cleaner electricity without affecting real-time streaming performance. Netflix should also continue improving video compression and local content caching through Open Connect, reducing unnecessary data transmission while maintaining picture quality. Finally, it should work with AWS to publish more detailed information about the electricity and water footprints of its cloud infrastructure, including regional water consumption and cooling methods.
 ---
 
 ## References (numbered list with links)
-*List every source you cited, as a numbered list. Use direct links to official reports or reputable analyses. Example:*  
-1. *Organisation/Report title (Year).* [Link](https://example.org)  
-2. *Provider tool or dashboard doc.* [Link](https://example.org)
+1. Google (2026). 2026 Environmental Report – Sustainability Strategy and Progress.
+Google Sustainability – 2026 Environmental Report.
+2. Google (2026). 2026 Environmental Report – Detailed Environmental Disclosures, FY2025.
+Download the full report (PDF) 
+3. Netflix (2026). 2025 Environmental, Social and Governance Report.
+Netflix Investor Relations – ESG Reports
 
-> **Tips**: Prefer recent operator/platform sustainability reports; electricity‑sector analyses (e.g., IEA/EIA); major cloud carbon‑tool docs (AWS CCFT / Google Carbon Footprint / Azure Carbon Optimisation). Match each number to an inline citation in the text like this: `[1]`.
 
----
+
 
 ## Optional appendix (delete if unused)
-- **Figure A1**: *Intensity vs time for two regions with your recommended window highlighted.*
-- **Data extraction notes**: *Where you pulled numbers from (page/table), any assumptions.*
-- **Glossary (one‑liners)**: *LB, MB, WUE, Scope 1/2/3.*
+- **Figure A1**: *Electricity carbon intensity vs time in two regions
+- **Data extraction notes**: Google's energy, emissions and water figures should be taken from its 2026 Environmental Report, covering 2025.
+- Google's electricity consumption should be separated into total company consumption and data-centre consumption.
+- Scope 2 emissions should be recorded using both location-based and market-based methods.
+- Google's water consumption should be distinguished from water replenishment.
+- Netflix's emissions and electricity figures should be extracted from its 2025 ESG Report.
+- **Glossary (one‑liners)**: Term
+
+Definition
+
+LB
+
+Location-based emissions: emissions calculated using the average carbon intensity of the local electricity grid.
+
+MB
+
+Market-based emissions: emissions calculated using contractual electricity purchases and renewable energy certificates.
+
+WUE
+
+Water Usage Effectiveness: water consumed by a data centre divided by IT equipment energy consumption, measured in litres/kWh.
+
+Scope 1
+
+Direct emissions from sources owned or controlled by a company.
+
+Scope 2
+
+Indirect emissions from purchased electricity, heating and cooling.
+
+Scope 3
+
+Other indirect emissions across the company's value chain, including suppliers, manufacturing and transportation.
+
+CFE
+
+Carbon-free energy, electricity generated without direct carbon emissions.
+
+PPA
+
+Power Purchase Agreement, a contract to purchase electricity from an energy generator.
+
+
+
 
 ---
 
 ### Formatting hints (delete after drafting)
-- Use short paragraphs, bullets, and tables sparingly for clarity.
-- Keep units consistent (e.g., gCO₂/kWh; kgCO₂). If you compute anything, show the formula.
-- Prefer **location‑based** data for comparisons across regions/times; mention MB only to explain the accounting difference.
-- Avoid vague claims (e.g., “green”, “sustainable”) unless backed by a specific metric and citation.
+1. Short paragraphs and bullet points improve readability.
+2. Electricity is measured in MWh or TWh.
+3. Greenhouse gas emissions are measured in tonnes of CO₂e.
+4. Carbon intensity is measured in gCO₂e/kWh.
+5. Water consumption is measured in litres or gallons.
+6. Location-based emissions are prioritised for regional comparisons.
+7. Market-based emissions are included to explain electricity procurement.
+8.Every factual statistic should have a numbered reference.
