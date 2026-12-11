@@ -12,13 +12,13 @@ First, choose:
 ---
 
 ## 1) Executive summary (≈150 words)
-
-## 2) Case A — Data‑centre operator: <Operator name>
 Data centres and digital platforms contribute to environmental pressures through electricity consumption, greenhouse gas emissions and water use. This report examines Google's data-centre operations and Netflix's digital streaming platform.
 
 Google: Google's 2026 Environmental Report highlights substantial investment in clean energy, but the continued growth of computing demand creates challenges for reducing the environmental impact of its data centres. In 2025, Google contracted more than 12 GW of additional clean energy. Its most important improvement should be to increase hourly, region-specific clean electricity matching, because annual renewable-energy purchases do not necessarily mean that electricity is clean when and where data centres consume it.
 
 Netflix: Netflix reports progress towards renewable electricity and emissions reduction, but its wider value chain remains a significant source of emissions. Its most important improvement should be to optimise video delivery and background computing according to electricity-grid carbon intensity, reducing emissions without compromising streaming quality.
+## 2) Case A — Data‑centre operator: <Operator name>
+
 ### 2.1 What they report (energy, carbon by scope, water)
 Google's 2026 Environmental Report covers its environmental performance during 2025. The following are its main quantitative findings:
 
