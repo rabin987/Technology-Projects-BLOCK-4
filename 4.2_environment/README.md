@@ -119,44 +119,16 @@ Netflix Investor Relations – ESG Reports
 - Scope 2 emissions should be recorded using both location-based and market-based methods.
 - Google's water consumption should be distinguished from water replenishment.
 - Netflix's emissions and electricity figures should be extracted from its 2025 ESG Report.
-- **Glossary (one‑liners)**: Term
-
-Definition
-
-LB
-
-Location-based emissions: emissions calculated using the average carbon intensity of the local electricity grid.
-
-MB
-
-Market-based emissions: emissions calculated using contractual electricity purchases and renewable energy certificates.
-
-WUE
-
-Water Usage Effectiveness: water consumed by a data centre divided by IT equipment energy consumption, measured in litres/kWh.
-
-Scope 1
-
-Direct emissions from sources owned or controlled by a company.
-
-Scope 2
-
-Indirect emissions from purchased electricity, heating and cooling.
-
-Scope 3
-
-Other indirect emissions across the company's value chain, including suppliers, manufacturing and transportation.
-
-CFE
-
-Carbon-free energy, electricity generated without direct carbon emissions.
-
-PPA
-
-Power Purchase Agreement, a contract to purchase electricity from an energy generator.
-
-
-
+- **Glossary (one‑liners)**:
+   Term   Definition
+  - LB    Location-based emissions: emissions calculated using the average carbon intensity of the local electricity grid.
+  -MB      Market-based emissions: emissions calculated using contractual electricity purchases and renewable energy certificates.
+  -WUE     Water Usage Effectiveness: water consumed by a data centre divided by IT equipment energy consumption, measured in litres/kWh.
+-Scope 1   Direct emissions from sources owned or controlled by a company.
+-Scope 2   Indirect emissions from purchased electricity, heating and cooling.
+-Scope 3    Other indirect emissions across the company's value chain, including suppliers, manufacturing and transportation.
+-CFE       Carbon-free energy, electricity generated without direct carbon emissions.
+-PPA      Power Purchase Agreement, a contract to purchase electricity from an energy generator.
 
 ---
 
